@@ -1,0 +1,45 @@
+{
+	"name": "chatgpt-desktop",
+	"version": "1.0.0",
+	"description": "Desktop application for ChatGPT",
+	"author": {
+		"name": "Olexandr Bielinskiy",
+		"email": "a4ivi4.mail@gmail.com"
+	},
+	"homepage": "https://chat.openai.com",
+	"main": "main.js",
+	"scripts": {
+		"start": "electron .",
+		"build": "electron-builder"
+	},
+	"devDependencies": {
+		"electron": "^38.0.0",
+		"electron-builder": "^24.13.3"
+	},
+	"build": {
+		"appId": "com.chatgpt.desktop",
+		"productName": "ChatGPT Desktop",
+		"copyright": "Copyright © 2024 a4ivi4",
+		"directories": {
+			"output": "dist",
+			"buildResources": "build"
+		},
+		"mac": {
+			"category": "public.app-category.utilities",
+			"icon": "build/icon.icns"
+		},
+		"win": {
+			"target": "nsis",
+			"icon": "build/icon.ico"
+		},
+		"linux": {
+			"target": [
+				"AppImage",
+				"deb"
+			],
+			"icon": "build/icon.png",
+			"maintainer": "Olexandr Bielinskiy (a4ivi4) <a4ivi4.mail@gmail.com>",
+			"vendor": "a4ivi4"
+		}
+	}
+}
